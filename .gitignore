@@ -1,0 +1,8 @@
+*.pt
+output_video.mp4
+__pycache__/
+venv/
+.venv/
+video.mp4
+
+output_video.zip
